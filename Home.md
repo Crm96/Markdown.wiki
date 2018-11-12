@@ -1,1 +1,1 @@
-**Welcome to the Wiki-Pokemon wiki!**
+**Welcome to the Wiki-Pokemon creppy wiki!**

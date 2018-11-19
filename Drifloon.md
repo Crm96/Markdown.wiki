@@ -9,6 +9,8 @@ Está formado por los espíritus de personas y Pokémon. Le encantan las estacio
 
 [WIki-pokemon](http://es.pokemon.wikia.com/wiki/Drifloon)
 
+* Su nombre proviene de las palabras inglesas drift (deriva) y balloon (globo)
+* Su nombre japonés, Fuwante, puede derivar de la onomatopeya fuwa fuwa, que significa suave, esponjoso, ligero.
 
 Normal | Varicolor
 ------------ | -------------

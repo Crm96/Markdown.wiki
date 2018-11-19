@@ -8,6 +8,9 @@ Durante el día está somnoliento, pero por la noche sale volando en grupo, aunq
 Pokemon wiki
 [http://es.pokemon.wikia.com/wiki/Drifblim](http://es.pokemon.wikia.com/wiki/Drifblim)
 
+* El nombre de Drifblim viene de las palabras inglesas drift (deriva) y blimp (dirigible no rígido).
+* Durante el día está somnoliento, pero por la noche sale volando en grupo, aunque nadie sabe dónde.
+
 Normal | Varicolor
 ------------ | -------------
 ![](https://vignette.wikia.nocookie.net/es.pokemon/images/b/b5/Drifblim_NB.gif/revision/latest?cb=20101125175321) | ![](https://vignette.wikia.nocookie.net/es.pokemon/images/4/4b/Drifblim_NB_variocolor.gif/revision/latest?cb=20101129172507)

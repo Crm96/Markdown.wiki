@@ -1,4 +1,4 @@
-![](https://cdn.images.express.co.uk/img/dynamic/143/590x/686169_1.jpg)
+https://vignette.wikia.nocookie.net/de.nintendo/images/c/c7/Logo_pokemon.png/revision/latest?cb=20110713092552
 
 
 

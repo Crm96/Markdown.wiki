@@ -8,3 +8,8 @@ Drifloon es el Pokémon Globo. Los Drifloon son de tipos ![](http://www.pokexper
 Está formado por los espíritus de personas y Pokémon. Le encantan las estaciones húmedas. Agarra las manos de los niños para llevárselos, pero siempre acaba siendo arrastrado.
 
 [WIki-pokemon](http://es.pokemon.wikia.com/wiki/Drifloon)
+
+
+Normal | Varicolor
+------------ | -------------
+![](https://vignette.wikia.nocookie.net/es.pokemon/images/3/3e/Drifloon_NB.gif/revision/latest?cb=20101101231722)| ![](https://vignette.wikia.nocookie.net/es.pokemon/images/2/21/Drifloon_NB_variocolor.gif/revision/latest?cb=20101129172454)

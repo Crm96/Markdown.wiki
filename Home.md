@@ -1,5 +1,4 @@
-https://vignette.wikia.nocookie.net/de.nintendo/images/c/c7/Logo_pokemon.png/revision/latest?cb=20110713092552
-
+![](https://vignette.wikia.nocookie.net/de.nintendo/images/c/c7/Logo_pokemon.png/revision/latest?cb=20110713092552)
 
 
 

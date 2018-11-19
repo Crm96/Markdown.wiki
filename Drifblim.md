@@ -6,3 +6,8 @@ Drifblim es el Pokémon Dirigible. Los Drifblim son de tipos ![](http://www.poke
 Durante el día está somnoliento, pero por la noche sale volando en grupo, aunque nadie sabe adónde. Transporta a gente y Pokémon volando pero, como se deja llevar, puede acabar en cualquier sitio.
 
 Pokemon wiki
+[http://es.pokemon.wikia.com/wiki/Drifblim](http://es.pokemon.wikia.com/wiki/Drifblim)
+
+Normal | Varicolor
+------------ | -------------
+![](https://vignette.wikia.nocookie.net/es.pokemon/images/b/b5/Drifblim_NB.gif/revision/latest?cb=20101125175321) | ![](https://vignette.wikia.nocookie.net/es.pokemon/images/4/4b/Drifblim_NB_variocolor.gif/revision/latest?cb=20101129172507)
